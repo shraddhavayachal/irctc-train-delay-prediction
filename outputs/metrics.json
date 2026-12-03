@@ -1,0 +1,23 @@
+{
+  "best_model": "Ridge Regression",
+  "benchmarks": {
+    "Ridge Regression": {
+      "cv_r2": 0.896,
+      "test_mae_min": 5.97,
+      "test_rmse_min": 7.48,
+      "test_r2": 0.9045
+    },
+    "Random Forest": {
+      "cv_r2": 0.8446,
+      "test_mae_min": 7.12,
+      "test_rmse_min": 9.27,
+      "test_r2": 0.8534
+    },
+    "Gradient Boosting": {
+      "cv_r2": 0.8997,
+      "test_mae_min": 6.16,
+      "test_rmse_min": 7.8,
+      "test_r2": 0.8962
+    }
+  }
+}
